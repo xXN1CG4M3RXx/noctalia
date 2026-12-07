@@ -124,6 +124,8 @@ colors_changed = "/usr/sbin/hyprctl reload"
 
 [lockscreen]
 blur_intensity = 0.35
+transition = [ "fade" ]
+transition_duration = 400
 
 [lockscreen_widgets]
 enabled = true
