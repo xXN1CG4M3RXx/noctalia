@@ -79,6 +79,14 @@ settings_show_advanced = true
 [system.monitor]
 gpu_poll_seconds = 2
 
+[shell.animation]
+enabled = true
+speed = 0.75
+
+[wallpaper]
+transition = [ "fade" ]
+transition_duration = 400
+
 [theme]
 community_palette = "Oxocarbon"
 mode = "dark"
