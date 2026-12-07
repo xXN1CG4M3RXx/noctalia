@@ -39,13 +39,17 @@ circular_avatar = false
     auto_sync = true
 
     [shell.panel]
-        open_near_click_control_center = true
-        session_placement = "floating"
-        session_position = "center"
-        transparency_mode = "glass"
-        borders = false
-        shadow = true
-        list_item_background = true
+            open_near_click_control_center = true
+            session_placement = "floating"
+            session_position = "center"
+            transparency_mode = "glass"
+            borders = false
+            shadow = true
+            list_item_background = true
+            control_center_placement = "floating"
+            control_center_position = "auto"
+            wallpaper_placement = "floating"
+            wallpaper_position = "auto"
 
     [shell.screenshot]
     copy_to_clipboard = false
