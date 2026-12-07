@@ -27,13 +27,25 @@ launch_apps_as_systemd_services = true
 polkit_agent = true
 settings_show_advanced = true
 
+# macOS-like look: rounder corners, flat borderless controls
+corner_radius_scale = 1.5
+button_borders = false
+card_borders = false
+popup_borders = false
+input_borders = false
+circular_avatar = false
+
     [shell.greeter_sync]
     auto_sync = true
 
     [shell.panel]
-    open_near_click_control_center = true
-    session_placement = "floating"
-    session_position = "center"
+        open_near_click_control_center = true
+        session_placement = "floating"
+        session_position = "center"
+        transparency_mode = "glass"
+        borders = false
+        shadow = true
+        list_item_background = true
 
     [shell.screenshot]
     copy_to_clipboard = false
@@ -78,6 +90,9 @@ settings_show_advanced = true
 
 [system.monitor]
 gpu_poll_seconds = 2
+
+[control_center]
+show_avatar_border = false
 
 [shell.animation]
 enabled = true
