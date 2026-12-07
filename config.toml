@@ -118,3 +118,165 @@ show_labels = false
 # Reload Hyprland when the palette changes so window borders follow the
 # wallpaper accent (colors.lua re-reads the generated GTK CSS on reload).
 colors_changed = "/usr/sbin/hyprctl reload"
+
+# --- Lockscreen (macOS-like, reworked Dec 2026) ---------------------------
+# Declarative here; the Settings-UI editor writes to settings.toml instead.
+
+[lockscreen]
+blur_intensity = 0.35
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@HDMI-A-1",
+    "lockscreen-login-box@HDMI-A-2",
+    "lockscreen-login-box@eDP-1",
+    "lockscreen-clock-date-hdmi1",
+    "lockscreen-clock-time-hdmi1",
+    "lockscreen-clock-date-edp",
+    "lockscreen-clock-time-edp",
+]
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.75
+        background_radius = 16.0
+        center_password_text = false
+        input_opacity = 0.9
+        input_radius = 8.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = false
+        show_media_controls = false
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = false
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.75
+        background_radius = 16.0
+        center_password_text = false
+        input_opacity = 0.9
+        input_radius = 8.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = false
+        show_media_controls = false
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = false
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 640.0
+    cy = 618.0
+    output = "eDP-1"
+    placement_height = 800.0
+    placement_width = 1280.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.75
+        background_radius = 16.0
+        center_password_text = false
+        input_opacity = 0.9
+        input_radius = 8.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = false
+        show_media_controls = false
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = false
+
+    [lockscreen_widgets.widget.lockscreen-clock-date-hdmi1]
+    box_height = 70.0
+    box_width = 700.0
+    cx = 960.0
+    cy = 280.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-clock-date-hdmi1.settings]
+        format = "{:%A, %d. %B}"
+
+    [lockscreen_widgets.widget.lockscreen-clock-time-hdmi1]
+    box_height = 200.0
+    box_width = 600.0
+    cx = 960.0
+    cy = 430.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-clock-time-hdmi1.settings]
+        format = "{:%H:%M}"
+
+    [lockscreen_widgets.widget.lockscreen-clock-date-edp]
+    box_height = 50.0
+    box_width = 500.0
+    cx = 640.0
+    cy = 190.0
+    output = "eDP-1"
+    placement_height = 800.0
+    placement_width = 1280.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-clock-date-edp.settings]
+        format = "{:%A, %d. %B}"
+
+    [lockscreen_widgets.widget.lockscreen-clock-time-edp]
+    box_height = 140.0
+    box_width = 400.0
+    cx = 640.0
+    cy = 290.0
+    output = "eDP-1"
+    placement_height = 800.0
+    placement_width = 1280.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-clock-time-edp.settings]
+        format = "{:%H:%M}"
